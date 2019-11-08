@@ -1,0 +1,1 @@
+Através do menu de opções, o usuário pode acessar uma lista contendo os publicadores nos quais o usuário está inscrito.
