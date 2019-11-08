@@ -6,4 +6,6 @@ Neste menu, o usuário pode:
 **3-** Pressionar o botão *publicadores inscritos* para acessar uma lista contendo os publicadores nos quais o usuário está inscrito;  
 ***3.1-*** Este botão pode possuir uma "exclamação", que notificará o usuário caso algum dos publicadores inscritos tenha publicado pelo menos um boletim que ainda não foi lido;  
 **4-** Pressionar o botão *buscar publicador* para acessar a página de busca à publicadores;  
-**5-** Pressionar o botão *opções de conta* para acessar a página contendo opções de modificações de dados da conta.
+**5-** Pressionar o botão *opções de conta* para acessar a página contendo opções de modificações de dados da conta;  
+**6-** Pressionar novamente o botão do menu de opções no canto superior direito da tela para retornar à pagina que o usuário estava acessando.
+
