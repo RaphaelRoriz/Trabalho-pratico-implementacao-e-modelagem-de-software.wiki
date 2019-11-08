@@ -2,6 +2,6 @@ Ao terminar de ler a notícia, o usuário tem a opção de acessar esta tela de 
 
 Nesta página, o usuário pode:
 
-**1-** Pressionar o campo de texto para digitar seu compentário. Caso deseje postá-lo, basta pressionar o botão "Publicar", logo abaixo do campo de texto;  
+**1-** Pressionar o campo de texto para digitar seu comentário. Caso deseje postá-lo, basta pressionar o botão "Publicar", logo abaixo do campo de texto;  
 ***1.1-*** Caso o usuário mude de idéia e deseje remover seu comentário publicado, basta pressionar o botão "X" à esquerda do mesmo em meio às publicações, e seu comentário será removido;  
 **2-** Pressionar na caixa do canto superior esquerdo da tela, para acessar a barra de ferramentas;  
