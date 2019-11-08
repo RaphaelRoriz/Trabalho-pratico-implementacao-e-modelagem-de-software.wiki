@@ -2,6 +2,6 @@ Ao fazer o login com sucesso, o usuário é direcionado à seu feed principal. N
 O feed também conta com uma barra de ferramentas no canto superior esquerdo, com recursos úteis ao usuário.
 Em seu feed, o usuário pode:  
 
-**1-** Pressionar na imagem ou no título da notícia para acessar a página de tal notícia;  
+**1-** Pressionar na imagem ou no título da notícia para acessar a página da mesma;  
 **2-** Pressionar no nome do publicador, ou seu logotipo no canto superior da notícia para acessar a página de tal publicador;  
 **3-** Pressionar na caixa do canto superior esquerdo da tela, para acessar a barra de ferramentas;  
