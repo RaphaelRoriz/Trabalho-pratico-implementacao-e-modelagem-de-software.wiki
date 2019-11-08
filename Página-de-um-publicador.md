@@ -2,7 +2,7 @@ Em qualquer momento, o usuário pode clicar no nome de algum publicador(ou em se
 Esta página conta com os boletins publicados pelo publicador em questão, exibidos em ordem cronológica de publicação, juntamente com sua data de publicação, e com seu número de likes.  
 Ao lado do nome do publicador, havéra um botão o qual parmite ao usuário se inscrever no mesmo, para poder acompanhar com mais facildiade as notícias publicadas pelo mesmo.  
 Nesta página, o usuário pode:  
-**1-** Pressionar o título ou a imagem do boletim para acessar sua página;
+**1-** Pressionar o título ou a imagem do boletim para acessar sua página;  
 **2-** Pressionar o botão "Inscrever-se neste publicador", para se tornar um inscrito do publicador em questão, fazendo com que seus boletins aparecam no feed do usuário;  
 ***2.1-*** Inscrever-se em um publicador gera uma notificação ao usuário, informando-o de que agora ele está inscrito no publicador em questão, e mudando o botão para "inscrito!";  
 ***2.2-*** Caso o usuário mude de ideia, e não deseje mais ser inscrito no publicador em questão, basta clicar novamente no botão de inscrição (agora mencionando "Inscrito!"). Isto fará com que ele deixe de ser inscrito no publicador.
