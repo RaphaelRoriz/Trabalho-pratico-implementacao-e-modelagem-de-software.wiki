@@ -3,5 +3,5 @@ Ao final da notícia, o usuário irá se deparar com dois botões, os quais dão
 Na página do boletim, o usuário pode:  
 **1-** Pressionar o nome do publicador (ou seu logotipo) para acessar a página deste publicador;  
 **2-** Pressionar o botão de Like para curtir a notícia;  
-***2.1-*** Caso o usuário mude de ideia, e deseje remover a curtida, basta acessar a notícia, e pressionar o botão de like novamente;  
+ ***2.1-*** Caso o usuário mude de ideia, e deseje remover a curtida, basta acessar a notícia, e pressionar o botão de like novamente;  
 **3-** Pressionar o botão de Comentar para acessar os comentários de outros usuários em relação â notícia lida.  
