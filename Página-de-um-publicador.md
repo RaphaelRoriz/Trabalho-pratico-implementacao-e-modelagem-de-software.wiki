@@ -6,7 +6,7 @@ Nesta página, o usuário pode:
 **2-** Pressionar o botão "Inscrever-se neste publicador", para se tornar um inscrito do publicador em questão, fazendo com que seus boletins aparecam no feed do usuário;  
 ***2.1-*** Inscrever-se em um publicador gera uma notificação ao usuário, informando-o de que agora ele está inscrito no publicador em questão, e mudando o botão para "inscrito!";  
 ***2.2-*** Caso o usuário mude de ideia, e não deseje mais ser inscrito no publicador em questão, basta clicar novamente no botão de inscrição (agora mencionando "Inscrito!"). Isto notificará o usuário da ação, e fará com que ele deixe de ser inscrito no publicador.  
-**3-** Pressionar na caixa do canto superior esquerdo da tela, para acessar a barra de ferramentas;    
+**3-** Pressionar na caixa do canto superior esquerdo da tela, para acessar a barra de ferramentas;  
 [tela]:https://github.com/RaphaelRoriz/Trabalho-pratico-implementacao-e-modelagem-de-software/blob/master/Prot%C3%B3tipo%20UFLANews/014%20-%20FeedPublicador.png
 
 ![alt text][tela]
