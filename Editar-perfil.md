@@ -2,4 +2,4 @@ Ao pressionar o botão *opções de conta* no menu de opções, o usuário acess
 **1-** Alterar seu nome de usuário;  
 **2-** Alterar sua senha;  
 **3-** Alterar sua foto de perfil, pressionando o espaço reservado para a mesma;  
-**4-** Retornar ao seu feed principal, bem como confirmar as mudanças realizadas através do botão *Confirmar*, na parte inferior da tela;
+**4-** Retornar ao seu [feed principal](https://github.com/RaphaelRoriz/Trabalho-pratico-implementacao-e-modelagem-de-software/wiki/Feed-principal "Guia - Feed principal"), bem como confirmar as mudanças realizadas através do botão *Confirmar*, na parte inferior da tela;
