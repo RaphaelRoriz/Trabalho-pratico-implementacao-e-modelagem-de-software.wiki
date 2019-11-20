@@ -5,4 +5,6 @@ Nesta página, o usuário pode:
 ***1.2-*** Exibidos os resultados, o usuários pode pressionar [o nome ou o logotipo de um publicador para acessar sua página](https://github.com/RaphaelRoriz/Trabalho-pratico-implementacao-e-modelagem-de-software/wiki/P%C3%A1gina-de-um-publicador "Guia- Página do publicador");  
 **2-** Pressionar o [botão no canto superio direito da tela para acessar o menu de opções](https://github.com/RaphaelRoriz/Trabalho-pratico-implementacao-e-modelagem-de-software/wiki/Menu-de-op%C3%A7%C3%B5es "Guia - Menu de opções").
 
-![alt text]:(https://github.com/RaphaelRoriz/Trabalho-pratico-implementacao-e-modelagem-de-software/blob/master/Prot%C3%B3tipo%20UFLANews/009%20-%20BuscarPublicadores.png)
+[diagrama]:https://github.com/RaphaelRoriz/Trabalho-pratico-implementacao-e-modelagem-de-software/blob/master/Casos%20De%20Uso%20UFLANewsReduzido.png "Diagrama de casos de uso"
+
+![alt text][diagrama]
