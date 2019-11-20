@@ -3,4 +3,7 @@ Nesta tela, o usuário pode:
 **1-** Pressionar o nome ou o logotipo do publicador para acessar sua página;  
 **2-** Pressionar o botão no canto superio direito da tela para acessar o menu de opções.
 
+[tela]:https://github.com/RaphaelRoriz/Trabalho-pratico-implementacao-e-modelagem-de-software/blob/master/Prot%C3%B3tipo%20UFLANews/008%20-%20PublicadoresInscritos.png
+![alt text][tela]
+
 
