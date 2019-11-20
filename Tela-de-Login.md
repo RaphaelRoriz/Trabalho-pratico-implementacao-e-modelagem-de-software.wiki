@@ -8,3 +8,7 @@ Caso as credenciais informadas estejam corretas, o usuário será então redirec
 
 ***Caso o usuário não possua uma conta:***  
 Deve-se então, primeiramente, pressionar o botão ["Criar conta"](https://github.com/RaphaelRoriz/Trabalho-pratico-implementacao-e-modelagem-de-software/wiki/Cria%C3%A7%C3%A3o-de-conta "Guia - Criar conta")
+
+[tela]:https://github.com/RaphaelRoriz/Trabalho-pratico-implementacao-e-modelagem-de-software/blob/master/Prot%C3%B3tipo%20UFLANews/001%20-%20TelaLogin.png
+
+![alt text][tela]
